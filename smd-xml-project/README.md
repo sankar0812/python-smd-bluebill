@@ -2,6 +2,7 @@ Start MongoDB.
 Start Flask API:
 
 Upload single XML via Postman:
+-------------------------------
 POST http://localhost:5000/upload_xml
 Body → form-data → key=file, type=File, choose XML file
 
@@ -14,6 +15,7 @@ GET http://localhost:5000/download_report
 Downloads a dynamic Excel report with flattened fields
 
 Features:
+---------
 Fully dynamic XML parsing → any structure works
 
 Supports single & multiple XML uploads
