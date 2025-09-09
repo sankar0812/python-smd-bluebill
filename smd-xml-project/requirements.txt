@@ -1,0 +1,8 @@
+pymongo
+pandas
+lxml
+flask
+openpyxl
+werkzeug
+pyyaml
+
